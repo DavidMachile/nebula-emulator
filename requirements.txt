@@ -1,0 +1,4 @@
+PySide6-Essentials>=6.6
+grpcio>=1.60
+protobuf>=4.25
+Pillow>=10.0
